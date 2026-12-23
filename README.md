@@ -4,7 +4,7 @@
 
 Dashboard em Power BI com 61.252 registros de venda, de janeiro de 2021 a abril de 2024.
 
-!\[Visão geral do dashboard](assets/visao-geral.png)
+![Visão geral do dashboard](assets/visao-geral.png)
 
 ## Principais conclusões
 
@@ -30,7 +30,7 @@ Dezembro ficou fora da comparação porque a base não tem dezembro de 2023. Ess
 * Evolução mensal das vendas
 * Página de detalhamento, com filtros por vendedor, produto, categoria e cargo
 
-!\[Página de detalhamento](assets/detalhamento.png)
+![Página de detalhamento](assets/detalhamento.png)
 
 ## Tratamento dos dados
 
@@ -45,10 +45,10 @@ Dezembro ficou fora da comparação porque a base não tem dezembro de 2023. Ess
 ```dax
 % do Faturamento =
 DIVIDE(
-    \[TotalVendas],
+    [TotalVendas],
     CALCULATE(
-        \[TotalVendas],
-        REMOVEFILTERS('Bike Base Aula'\[VendedorCompleto])
+        [TotalVendas],
+        REMOVEFILTERS('Bike Base Aula'[VendedorCompleto])
     )
 )
 ```
