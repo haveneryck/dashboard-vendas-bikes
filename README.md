@@ -57,7 +57,7 @@ Calcula a participação de cada vendedor no faturamento total. Sem o `REMOVEFIL
 
 ## Limitações
 
-* **Base de estudo:** não representa uma empresa real.
+* **Base de estudo:** fornecida no curso, com vendedores e produtos do AdventureWorks, banco de exemplo da Microsoft. Não representa uma empresa real.
 * **Meses ausentes:** não há junho e julho em nenhum ano, e faltam outros meses em 2021. A linha do tempo liga os pontos vizinhos nesses intervalos.
 * **2024 parcial:** a base tem só 352 registros nesse ano, até abril. Não deve ser comparado com os anteriores.
 * **Categoria pouco confiável:** mais da metade dos produtos aparece em mais de uma categoria.
